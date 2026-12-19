@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JARVIS 18</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ min-height:100vh;
+ background:#050b18;
+ color:#eaf7ff;
+ font-family:Arial,sans-serif;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+}
+main{width:90%;max-width:500px}
+h1{color:#35d9ff;letter-spacing:4px}
+.core{
+ width:170px;height:170px;
+ border:3px solid #35d9ff;
+ border-radius:50%;
+ margin:35px auto;
+ display:grid;place-items:center;
+ box-shadow:0 0 35px #168bbd;
+ font-size:25px;color:#35d9ff;
+}
+p{color:#9db5c9}
+button{
+ background:#35d9ff;color:#06101e;
+ border:0;border-radius:25px;
+ padding:15px 35px;font-size:16px;
+ font-weight:bold;
+}
+footer{margin-top:55px;color:#71869c;font-size:12px}
+</style>
+</head>
+<body>
+<main>
+<h1>JARVIS 18</h1>
+<div class="core">J18</div>
+<h2>I AM JARVIS 18</h2>
+<p>Your Personal AI Assistant</p>
+<button onclick="alert('JARVIS 18 is ready!')">
+START SYSTEM
+</button>
+<footer>POWERED BY ZORVANT</footer>
+</main>
+</body>
+</html>
+index,,html
